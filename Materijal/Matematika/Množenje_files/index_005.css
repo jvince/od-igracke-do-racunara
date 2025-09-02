@@ -1,0 +1,208 @@
+/*<pre>*/
+
+/* podebljano  'uredi' */
+#ca-edit a { font-weight: bold !important; }
+
+/* donacije  */
+#siteNotice {
+    margin-top:5px;
+    padding-left: 4px;
+    font-style: italic;
+    text-align: center;
+    padding-top: 0; /* until they fix [[bugzilla:19219]] */
+}
+
+.NavToggle {
+       font-size: x-small;
+       float:right;
+}
+
+/* podebljano 'prijavi se' */
+#pt-login {
+       font-weight: bold;
+}
+
+#pt-anonlogin {
+       font-weight: bold;
+}
+
+/* Pozicioniranje desnog gornjeg kuta, za neke predloške */
+
+div.topicon {
+    position: absolute; 
+    z-index: 100; 
+    top: 10px;
+    display: block !important;
+}
+
+#coordinates {  
+    position: absolute;
+    z-index: 1;
+    border: none;
+    background: none;
+    right: 30px;
+    top: 2.1em;
+    float: right;
+    margin: 0.0em;
+    padding: 0.0em;
+    line-height: 1.5em;
+    text-align: right;
+    text-indent: 0;
+    font-size: 85%;
+    text-transform: none;
+    white-space: nowrap;
+}
+ /****************************/
+ /* BEGIN LIGHT BLUE SECTION */
+ /****************************/
+ /* Make all non-namespace pages have a light blue content area. This is done by
+    setting the background color for all #content areas to light blue and then
+    overriding it for any #content enclosed in a .ns-0 (main namespace). I then
+    do the same for the "tab" background colors. --Lupo */
+ 
+ #content {
+     background: #F8FCFF; /* a light blue */
+ }
+ 
+ #content div.thumb {
+     border-color: #F8FCFF;
+ }
+ 
+ .ns-0 * #content {
+     background: white;
+ }
+ 
+ #mytabs li {
+     background: #F8FCFF;
+ }
+ 
+ .ns-0 * #mytabs li {
+     background: white;
+ }
+ 
+ #mytabs li a {
+     background-color: #F8FCFF;
+ }
+ 
+ .ns-0 * #mytabs li a {
+     background-color: white;
+ }
+ 
+ #p-cactions li a, #p-cactions li a:hover, #p-cactions li.selected a {
+     background-color: #F8FCFF;
+ }
+ 
+ .ns-0 * #p-cactions li a {
+     background-color: #fbfbfb;
+ }
+ 
+ .ns-0 * #p-cactions li.selected a, .ns-0 * #p-cactions li a:hover {
+     background-color: white;
+ }
+ 
+ .ns-0 * #content div.thumb {
+     border-color: white;
+ }
+ 
+ol.references {
+   font-size: 100%;
+}
+
+.references-small { font-size: 90%;}
+
+.ns-3 #content { 
+    background: #FFFFF0;
+
+ /**************************/
+ /* END LIGHT BLUE SECTION */
+ /**************************/
+/* Naranđasta boja */
+.BGorange1 { background-image: url(http://upload.wikimedia.org/wikipedia/it/0/02/BGorange1.jpg); top; background-repeat:repeat-x;}
+
+.BGorange2 { background-image: url(http://upload.wikimedia.org/wikipedia/it/a/a7/BGorange2.jpg); top; background-repeat:repeat-x;}
+
+.PPcornerTop { background-image: url(http://upload.wikimedia.org/wikipedia/it/e/e4/PPcornerTop2.gif); background-position:top left; background-repeat:no-repeat; width:10px; height:10px;}
+
+.PPcornerBottom { background-image: url(http://upload.wikimedia.org/wikipedia/it/c/c1/PPcornerBottom.gif); background-position:bottom left; background-repeat:no-repeat; width:10px; height:10px;}
+
+.PPradiusTop {background-image: url(http://upload.wikimedia.org/wikipedia/it/7/70/PPradiusTop.gif);    
+   background-position:top left; 
+   repeat:no-repeat; 
+   width:13px; 
+   height:13px;
+}
+
+.PPradiusBottom {background-image: url(http://upload.wikimedia.org/wikipedia/it/7/70/PPradiusBottom.gif); 
+   background-position:bottom left; 
+   repeat:no-repeat; 
+   width:13px; 
+   height:13px;
+}
+
+.B-topright { background-image: url(http://upload.wikimedia.org/wikipedia/it/a/a8/B_topright.png); no-repeat right; 
+   width: 13px; 
+   height: 14px;
+}
+
+.B-topleft { background-image: url(http://upload.wikimedia.org/wikipedia/it/e/ea/B_topleft.png); no-repeat left; 
+   width: 13px; 
+   height: 14px;
+}
+
+.B-bottomright { background-image: url(http://upload.wikimedia.org/wikipedia/it/a/a9/B_bottomright.png); no-repeat right;
+   width: 13px; 
+   height: 14px;
+}
+
+.B-bottomleft { background-image: url(http://upload.wikimedia.org/wikipedia/it/f/f3/B_bottomleft.png); no-repeat left; 
+   width: 13px; 
+   height: 14px;
+}
+
+/* Plava boja */
+
+.BGblue1 { background-image: url(http://upload.wikimedia.org/wikipedia/commons/3/3e/BGblue1.jpg); top; background-repeat:repeat-x;}
+
+.BGblue2 { background-image: url(http://upload.wikimedia.org/wikipedia/commons/f/f7/BGblue2.jpg); top; background-repeat:repeat-x;}
+
+.PBcornerTop { background-image: url(http://upload.wikimedia.org/wikipedia/commons/b/b8/PBcornerTop2.gif); background-position:top left; background-repeat:no-repeat; width:10px; height:10px;}
+
+.PBcornerBottom { background-image: url(http://upload.wikimedia.org/wikipedia/commons/5/51/PBcornerBottom.gif); background-position:bottom left; background-repeat:no-repeat; width:10px; height:10px;}
+
+.PBradiusTop {background-image: url(http://upload.wikimedia.org/wikipedia/commons/e/e6/PBradiusTop.gif);    
+   background-position:top left; 
+   repeat:no-repeat; 
+   width:13px; 
+   height:13px;
+}
+
+.PBradiusBottom {background-image: url(http://upload.wikimedia.org/wikipedia/commons/e/e1/PBradiusBottom.gif); 
+   background-position:bottom left; 
+   repeat:no-repeat; 
+   width:13px; 
+   height:13px;
+}
+
+.newpage {
+  color: white;
+  background-color: blue;
+}
+
+.minor {
+color: black;
+background-color: #98D0EE;
+}
+
+.mw-plusminus-pos {
+  color:#006400;
+}
+
+.mw-plusminus-neg {
+  color:#8B0000;
+}
+
+ .geo-default, .geo-dms, .geo-dec  { display: inline; }
+ .geo-nondefault, .geo-multi-punct { display: none; }
+ .longitude, .latitude             { white-space: nowrap; }
+
+/*</pre>*/

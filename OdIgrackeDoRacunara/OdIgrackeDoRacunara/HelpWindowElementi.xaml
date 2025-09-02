@@ -1,0 +1,36 @@
+﻿<Window x:Class="OdIgrackeDoRacunara.HelpWindowElementi"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:OdIgrackeDoRacunara"
+        Title="Pomoć" Height="415" Width="411" Background="{StaticResource Background}" Icon="/OdIgrackeDoRacunara;component/Help.ico" ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
+<DockPanel LastChildFill="True">
+        <StackPanel DockPanel.Dock="Bottom" Margin="5" >
+            <local:ImageButton Source="Slike/Cross.png" Width="60" Height="60" Background="#FF096CF1" Style="{StaticResource NavButton}" FontFamily="/OdIgrackeDoRacunara;component/Fonts/#Buxton Sketch" Click="ImageButton_Click" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical" Margin="5">
+            <StackPanel Orientation="Vertical" Margin="0,0,0,20">
+                <Label Content="Istraži delove kalkulatora!" Background="Transparent" FontFamily="Buxton Sketch" FontSize="22" />
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Koristi strelice " TextWrapping="Wrap" Background="Transparent" FontFamily="Buxton Sketch" FontSize="22" />
+                    <local:ImageButton Margin="5,0,5,0" Width="20" Height="20" Source="Slike/ArrowLeft.png" Background="#FF7F0E80" Style="{StaticResource NavButton}" IsEnabled="False" />
+                    <local:ImageButton Margin="0,0,5,0" Width="20" Height="20" Source="Slike/ArrowRight.png" Background="#FF7F0E80" Style="{StaticResource NavButton}" IsEnabled="False" />
+                    <TextBlock Text="za informacije o delovima" TextWrapping="Wrap" Background="Transparent" FontFamily="Buxton Sketch" FontSize="22" />
+                </StackPanel>
+                <TextBlock Text="kalkulatora." TextWrapping="Wrap" Background="Transparent" FontFamily="Buxton Sketch" FontSize="22" />
+                <TextBlock Text="Probaj da klikneš na dugmiće kalkulatora kako bi video čemu služe. " TextWrapping="Wrap" Background="Transparent" FontFamily="Buxton Sketch" FontSize="22" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <local:ImageButton Width="30" Height="30" Source="Slike/Refresh.png" Background="Green" Style="{StaticResource NavButton}" IsEnabled="False" />
+                <Label Content="Pokaži sve delove kalkulatora" FontFamily="Buxton Sketch" FontSize="16" FontWeight="Normal" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,5,0,5">
+                <local:ImageButton Width="30" Height="30" Source="Slike/ArrowLeft.png" Background="#FF7F0E80" Style="{StaticResource NavButton}" IsEnabled="False" />
+                <Label Content="Pokaži prethodni deo kalkulatora" FontFamily="Buxton Sketch" FontSize="16" FontWeight="Normal" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <local:ImageButton Width="30" Height="30" Source="Slike/ArrowRight.png" Background="#FF7F0E80" Style="{StaticResource NavButton}" IsEnabled="False" />
+                <Label Content="Pokaži naredni deo kalkulatora" FontFamily="Buxton Sketch" FontSize="16" FontWeight="Normal" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" />
+            </StackPanel>
+        </StackPanel>
+    </DockPanel>
+</Window>

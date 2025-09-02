@@ -1,0 +1,2 @@
+@echo off
+msiexec /x {B99A4CCC-56CA-4075-BAFD-4363D5E53964}

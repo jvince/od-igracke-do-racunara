@@ -1,0 +1,156 @@
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Video\Video1.wmv
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Video\Video2.wmv
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Zvuk\Error.wav
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\OdIgrackeDoRacunara.exe
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\OdIgrackeDoRacunara.pdb
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Effects.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Interactions.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\System.Windows.Interactivity.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Effects.xml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Interactions.xml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\System.Windows.Interactivity.xml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\de\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\en\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\es\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\fr\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\it\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ja\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ko\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hans\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hant\Microsoft.Expression.Interactions.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\de\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\en\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\es\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\fr\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\it\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ja\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ko\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hans\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hant\System.Windows.Interactivity.resources.dll
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorDisplay.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorElements.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorNum.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorFunctional.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorOp.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorInfo.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\MainWindow.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorDisplay.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorElements.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorNum.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorFunctional.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorOp.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentIgraRacOperacije.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentMenu.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentSmesneStrane.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorInfo.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentUsingCalculator.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpMenuContent.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowElementi.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowIgra.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowSmesneStrane.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowUsingCalculator.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\MainWindow.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentElementiPage.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\WindowExitApp.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\App.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara_Content.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara_MarkupCompile.cache
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara_MarkupCompile.lref
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\App.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentIgraRacOperacije.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentMenu.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentSmesneStrane.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentUsingCalculator.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpMenuContent.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowElementi.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowIgra.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowSmesneStrane.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowUsingCalculator.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentElementiPage.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\WindowExitApp.baml
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.g.resources
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.Properties.Resources.resources
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.exe
+D:\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.pdb
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Video\Video1.wmv
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Video\Video2.wmv
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Zvuk\Error.wav
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\OdIgrackeDoRacunara.exe
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\OdIgrackeDoRacunara.pdb
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Effects.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Interactions.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Effects.xml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\Microsoft.Expression.Interactions.xml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\System.Windows.Interactivity.xml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\de\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\en\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\es\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\fr\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\it\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ja\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ko\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hans\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hant\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\de\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\en\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\es\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\fr\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\it\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ja\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\ko\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hans\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\bin\Debug\zh-Hant\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorDisplay.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorElements.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorNum.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorFunctional.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorOp.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorInfo.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\MainWindow.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorDisplay.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorElements.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorNum.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorFunctional.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorOp.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentIgraRacOperacije.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentMenu.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentSmesneStrane.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentCalculatorInfo.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentUsingCalculator.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpMenuContent.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowElementi.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowIgra.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowSmesneStrane.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowUsingCalculator.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\MainWindow.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentElementiPage.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\WindowExitApp.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\App.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara_Content.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara_MarkupCompile.cache
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara_MarkupCompile.lref
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\App.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentIgraRacOperacije.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentMenu.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentSmesneStrane.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentUsingCalculator.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpMenuContent.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowElementi.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowIgra.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowSmesneStrane.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\HelpWindowUsingCalculator.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\ContentElementiPage.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\WindowExitApp.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.g.resources
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.Properties.Resources.resources
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.exe
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\OdIgrackeDoRacunara\OdIgrackeDoRacunara\obj\x86\Debug\OdIgrackeDoRacunara.pdb

@@ -1,0 +1,34 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ei="http://schemas.microsoft.com/expression/2010/interactions" xmlns:ee="http://schemas.microsoft.com/expression/2010/effects" x:Class="ButtonTemplate.MainWindow"
+        Title="MainWindow" Height="350" Width="1200">
+    <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <WrapPanel x:Name="leftOperand" Height="150" Width="120" Background="Plum"  AllowDrop="True" Drop="Operand_Drop" DragOver="Operand_DragOver" />
+            <StackPanel Height="100" Width="100" Background="Red" AllowDrop="True" Drop="Operator_Drop" DragOver="Operator_DragOver">
+                <Label HorizontalAlignment="Center" FontSize="64" Name="operacija" Content="" />
+            </StackPanel>
+            <WrapPanel x:Name="rightOperand" Height="150" Width="120" Background="Plum" AllowDrop="True" Drop="Operand_Drop" DragOver="Operand_DragOver" />
+            <WrapPanel x:Name="result" Height="150" Width="120" Background="Yellow" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button x:Name="btnSabiranje" Content="+" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button x:Name="btnOduzimanje" Content="-" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal">
+        	<Button Content="0" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+        	<Button Content="1" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+        	<Button Content="2" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+        	<Button Content="3" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button Content="4" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button Content="5" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button Content="6" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button Content="7" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button Content="8" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button Content="9" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+            <Button Content="10" Height="100" Width="100" Template="{StaticResource SourceButton}" PreviewMouseDown="Cifra_PreviewMouseDown" />
+        </StackPanel>
+        <Label x:Name="lblInfo" />
+    </StackPanel>
+</Window>

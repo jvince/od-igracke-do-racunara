@@ -1,0 +1,55 @@
+﻿<Window x:Name="mainWindow" x:Class="Kalkulator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Kalkulator" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="d"
+        Title="Kalkulator" Width="310" Height="465" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize" Background="{DynamicResource ButtonNormalBackgroundFill}">
+    <Window.Resources>
+        <Style x:Key="DisplayStyle" TargetType="{x:Type Label}">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type Label}">
+                        <Grid>
+                            <Border CornerRadius="2" BorderThickness="1" BorderBrush="#44000000" />
+                            <TextBlock Text="{TemplateBinding Content}" Margin="10,0,10,0"
+                                       VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                       HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"/>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+        <StackPanel Orientation="Vertical">
+            <Label x:Name="tbDisplej" Style="{StaticResource DisplayStyle}" Height="40" Margin="10,10,10,0" FontSize="24" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Right" VerticalContentAlignment="Center" />
+            <Expander x:Name="expander" Style="{StaticResource AnimatedExpander}" IsExpanded="False" Margin="10,0,10,0" Expanded="Expander_Expanded" Collapsed="Expander_Collapsed" FlowDirection="RightToLeft">
+            <Label x:Name="tbOstatak" Style="{StaticResource DisplayStyle}" Height="40" FontSize="24" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" />
+            </Expander>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="BC" Content="C" Height="60" Width="130" Margin="5" Click="OperBtn_Click" Style="{StaticResource ButtonStyle}" FontSize="16" />
+                <Button x:Name="BS" Content="BS" Height="60" Width="130" Margin="5" Click="OperBtn_Click" Style="{StaticResource ButtonStyle}" FontSize="16" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+				<local:ImageButton x:Name="B1" Content="1" Source="/Slike/One.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+                <local:ImageButton x:Name="B2" Content="2" Source="/Slike/Two.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+                <local:ImageButton x:Name="B3" Content="3" Source="/Slike/Three.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+                <Button x:Name="BSabiranje" Content="+" Height="60" Width="60" Margin="5" Click="OperBtn_Click" Style="{StaticResource ButtonStyle}" FontSize="16" />
+            </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:ImageButton x:Name="B4" Content="4" Source="/Slike/Four.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+            <local:ImageButton x:Name="B5" Content="5" Source="/Slike/Five.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+            <local:ImageButton x:Name="B6" Content="6" Source="/Slike/Six.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+            <Button x:Name="BOduzimanje" Content="-" Height="60" Width="60" Margin="5" Click="OperBtn_Click" Style="{StaticResource ButtonStyle}" FontSize="16" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:ImageButton x:Name="B7" Content="7" Source="/Slike/Seven.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+            <local:ImageButton x:Name="B8" Content="8" Source="/Slike/Eight.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+            <local:ImageButton x:Name="B9" Content="9" Source="/Slike/Nine.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+            <Button x:Name="BMnozenje" Content="x" Height="60" Width="60" Margin="5" Click="OperBtn_Click" Style="{StaticResource ButtonStyle}" FontSize="16" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:ImageButton x:Name="B0" Content="0" Source="/Slike/Zero.png" Style="{StaticResource ImageButton}" Height="60" Width="60" Margin="5" Click="CifraBtn_Click" />
+            <Button x:Name="BJednako" Content="=" Height="60" Width="130" Margin="5" Click="OperBtn_Click" Style="{StaticResource ButtonStyle}" FontSize="16" />
+            <Button x:Name="BDeljenje" Content=":" Height="60" Width="60" Margin="5" Click="OperBtn_Click" Style="{StaticResource ButtonStyle}" FontSize="16" />
+        </StackPanel>
+        </StackPanel>
+</Window>

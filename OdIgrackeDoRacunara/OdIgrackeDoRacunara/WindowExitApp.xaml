@@ -1,0 +1,32 @@
+﻿<Window x:Class="OdIgrackeDoRacunara.WindowExitApp"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:OdIgrackeDoRacunara" Title="Izlazak iz programa"
+        Height="300" Width="300" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Topmost="True" ShowInTaskbar="False" Icon="/OdIgrackeDoRacunara;component/AttentionIcon.ico">
+	<Window.Background>
+		<LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+			<GradientStop Color="#FF00A8F0" Offset="0"/>
+			<GradientStop Color="White" Offset="1"/>
+			<GradientStop Color="#FFA7CFE8" Offset="0.663"/>
+		</LinearGradientBrush>
+	</Window.Background>
+
+    <DockPanel LastChildFill="True">
+        <Grid DockPanel.Dock="Bottom" Margin="5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0" HorizontalAlignment="Left">
+                <local:ImageButton x:Name="buttonYes" IsDefault="True" Content="Da" Width="60" Height="60" Style="{StaticResource NavButton}" Background="Green" Click="ButtonYes_Click" FontFamily="/OdIgrackeDoRacunara;component/Fonts/#Buxton Sketch" FontSize="29.333" Foreground="White" FontWeight="Bold" />
+            </StackPanel>
+            <StackPanel Grid.Column="1" HorizontalAlignment="Right">
+                <local:ImageButton IsCancel="True" Content="Ne" Width="60" Height="60" Style="{StaticResource NavButton}" FontFamily="/OdIgrackeDoRacunara;component/Fonts/#Buxton Sketch" FontSize="29.333" Foreground="White" FontWeight="Bold" Background="#FF7F0E80" />
+            </StackPanel>
+        </Grid>
+        <StackPanel Orientation="Horizontal">
+            <Image Width="100" Height="90" Source="Slike/Attention.png" Margin="5,0,5,0" />
+            <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" FontFamily="Buxton Sketch" FontSize="24" FontWeight="Bold">Da li ste sigurni?</TextBlock>
+        </StackPanel>
+    </DockPanel>
+</Window>

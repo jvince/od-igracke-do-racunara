@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B3DE12AD-00C8-4DD4-BEFB-98850C117948}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OdIgrackeDoRacunara</RootNamespace>
+    <AssemblyName>OdIgrackeDoRacunara</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <Utf8Output>true</Utf8Output>
+    <ExpressionBlendVersion>4.0.20525.0</ExpressionBlendVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>AppIcon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Expression.Effects" />
+    <Reference Include="Microsoft.Expression.Interactions" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Windows.Interactivity" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="ContentCalculatorDisplay.xaml.cs">
+      <DependentUpon>ContentCalculatorDisplay.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentCalculatorElements.xaml.cs">
+      <DependentUpon>ContentCalculatorElements.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentCalculatorNum.xaml.cs">
+      <DependentUpon>ContentCalculatorNum.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentCalculatorFunctional.xaml.cs">
+      <DependentUpon>ContentCalculatorFunctional.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentCalculatorOp.xaml.cs">
+      <DependentUpon>ContentCalculatorOp.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentIgraRacOperacije.xaml.cs">
+      <DependentUpon>ContentIgraRacOperacije.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentSmesneStrane.xaml.cs">
+      <DependentUpon>ContentSmesneStrane.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentCalculatorInfo.xaml.cs">
+      <DependentUpon>ContentCalculatorInfo.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ContentUsingCalculator.xaml.cs">
+      <DependentUpon>ContentUsingCalculator.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Effects.cs" />
+    <Compile Include="HelpMenuContent.xaml.cs">
+      <DependentUpon>HelpMenuContent.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="HelpWindowElementi.xaml.cs">
+      <DependentUpon>HelpWindowElementi.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="HelpWindowIgra.xaml.cs">
+      <DependentUpon>HelpWindowIgra.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="HelpWindowSmesneStrane.xaml.cs">
+      <DependentUpon>HelpWindowSmesneStrane.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="HelpWindowUsingCalculator.xaml.cs">
+      <DependentUpon>HelpWindowUsingCalculator.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ImageButton.cs" />
+    <Compile Include="ContentElementiPage.xaml.cs">
+      <DependentUpon>ContentElementiPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="WindowExitApp.xaml.cs">
+      <DependentUpon>WindowExitApp.xaml</DependentUpon>
+    </Compile>
+    <Page Include="ContentCalculatorDisplay.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ContentCalculatorElements.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ContentCalculatorNum.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ContentCalculatorFunctional.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ContentCalculatorOp.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ContentIgraRacOperacije.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ContentMenu.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ContentSmesneStrane.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ContentCalculatorInfo.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ContentUsingCalculator.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="HelpMenuContent.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="HelpWindowElementi.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="HelpWindowIgra.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="HelpWindowSmesneStrane.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="HelpWindowUsingCalculator.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ContentMenu.xaml.cs">
+      <DependentUpon>ContentMenu.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Page Include="ContentElementiPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="WindowExitApp.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BlendEmbeddedFont Include="Fonts\BuxtonSketch.ttf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\CooperBlackStd-Italic.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <BlendEmbeddedFont Include="Fonts\CooperBlackStd.otf">
+      <IsSystemFont>True</IsSystemFont>
+      <All>True</All>
+      <AutoFill>True</AutoFill>
+    </BlendEmbeddedFont>
+    <Resource Include="Slike\Pozadina.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Slike\Tabla.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Slike\PozadinaTest.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Slike\Apple.png" />
+    <Resource Include="Slike\Lemon.png" />
+    <Resource Include="Slike\Orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Slike\Smiley.png" />
+    <Resource Include="Slike\Cross.png" />
+    <Resource Include="Slike\Refresh.png" />
+    <Resource Include="Slike\ArrowLeft.png" />
+    <Resource Include="Slike\ArrowRight.png" />
+    <Resource Include="AppIcon.ico" />
+    <Resource Include="AttentionIcon.ico" />
+    <Resource Include="Slike\Attention.png" />
+    <Resource Include="Slike\Play.png" />
+    <Resource Include="Slike\Stop.png" />
+    <Resource Include="Slike\qwerty.png" />
+    <Resource Include="Help.ico" />
+    <Resource Include="Slike\MovieFrameBackground.png" />
+    <Content Include="Video\Video1.wmv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Video\Video2.wmv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Zvuk\Error.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\Expression\Blend\.NETFramework\v4.0\Microsoft.Expression.Blend.WPF.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

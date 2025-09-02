@@ -1,0 +1,55 @@
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\MainWindow.baml
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\MainWindow.g.cs
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\App.g.cs
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator_MarkupCompile.cache
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.g.resources
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.Properties.Resources.resources
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\ResGen.read.1.tlog
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\ResGen.write.1.tlog
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\bin\Debug\Kalkulator.exe
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\bin\Debug\Kalkulator.pdb
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.exe
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.pdb
+C:\Users\hob\Desktop\Kalkulator\Kalkulator\obj\x86\Debug\App.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\Kalkulator.exe.config
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\Kalkulator.exe
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\Kalkulator.pdb
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\Microsoft.Expression.Effects.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\Microsoft.Expression.Interactions.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\System.Windows.Interactivity.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\Microsoft.Expression.Effects.xml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\Microsoft.Expression.Interactions.xml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\System.Windows.Interactivity.xml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\de\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\en\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\es\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\fr\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\it\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\ja\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\ko\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\zh-Hans\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\zh-Hant\Microsoft.Expression.Interactions.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\de\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\en\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\es\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\fr\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\it\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\ja\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\ko\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\zh-Hans\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\bin\Debug\zh-Hant\System.Windows.Interactivity.resources.dll
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\App.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator_MarkupCompile.cache
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator_MarkupCompile.lref
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\App.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.baml
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.g.resources
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.Properties.Resources.resources
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.exe
+C:\Users\hob\Documents\Visual Studio 2010\Projects\OdIgrackeDoRacunara\Kalkulator\Kalkulator\obj\x86\Debug\Kalkulator.pdb

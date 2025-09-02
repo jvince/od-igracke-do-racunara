@@ -1,0 +1,26 @@
+﻿<Window x:Class="OdIgrackeDoRacunara.HelpMenuContent"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:OdIgrackeDoRacunara"
+        Title="Pomoć" Height="435" Width="300" Background="{StaticResource Background}" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="/OdIgrackeDoRacunara;component/Help.ico">
+    <DockPanel LastChildFill="True">
+        <StackPanel DockPanel.Dock="Bottom" Margin="5" >
+            <local:ImageButton Source="Slike/Cross.png" Width="60" Height="60" Background="#FF096CF1" Style="{StaticResource NavButton}" FontFamily="/OdIgrackeDoRacunara;component/Fonts/#Buxton Sketch" Click="ImageButton_Click" />
+        </StackPanel>
+        <StackPanel Orientation="Vertical" Margin="5">
+            <Label Background="Transparent" Content="Izaberi jednu sekciju na tabli. " FontFamily="Buxton Sketch" FontSize="22" />
+            <TextBlock Margin="5,5,5,20" Background="Transparent" Text="Ako prvi put koristiš program sekcije posećuj po redu." FontFamily="Buxton Sketch" FontSize="22" TextWrapping="Wrap" />
+            <TextBlock Margin="0,0,5,5" Background="Transparent" Text="Objašnjenja značenja dugmića" FontFamily="Buxton Sketch" FontSize="18" TextWrapping="Wrap" TextDecorations="Underline" />
+            <StackPanel Orientation="Horizontal">
+                <local:ImageButton Width="30" Height="30" Source="Slike/Cross.png" Background="#FF096CF1" Style="{StaticResource NavButton}" IsEnabled="False" />
+                <Label Content="Vrati se na prethodnu stranu." FontFamily="Buxton Sketch" FontSize="16" FontWeight="Normal" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" />
+            </StackPanel>
+            <TextBlock Margin="35,0,0,0" Text="Ako si već na početnoj strani, dugme služi za izlazak iz programa." TextWrapping="Wrap" FontFamily="Buxton Sketch" FontSize="16" FontWeight="Normal"  />
+            <StackPanel Orientation="Horizontal" Margin="0,5,0,5">
+                <local:ImageButton Content="i" Width="30" Height="30" Background="#EF7900" Foreground="White" Style="{DynamicResource NavButton}" FontFamily="/OdIgrackeDoRacunara;component/Fonts/#Cooper Std Black" FontWeight="Bold" FontSize="22" IsEnabled="False" />
+                <Label Content="Informacije/Pomoć." FontFamily="Buxton Sketch" FontSize="16" FontWeight="Normal" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" />
+            </StackPanel>
+            <TextBlock Margin="35,0,0,0" Text="Svaka sekcija ima svoju pomoć. Zatraži je ako sekciju posećuješ prvi put." TextWrapping="Wrap" FontFamily="Buxton Sketch" FontSize="16" FontWeight="Normal"  />
+        </StackPanel>
+    </DockPanel>
+</Window>
